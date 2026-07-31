@@ -1,0 +1,1 @@
+document.querySelectorAll('button').forEach(b=>b.onclick=()=>window.open('https://wa.me/6287726628586?text='+encodeURIComponent('Halo, saya ingin memesan '+b.parentElement.querySelector('h3').innerText),'_blank'));
